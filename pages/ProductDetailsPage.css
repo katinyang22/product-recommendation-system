@@ -1,0 +1,439 @@
+.product-details-page {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 2rem;
+    background-color: #FBF6E4;
+    font-family: 'Lora', serif;
+    color: #6A7243;
+}
+
+.product-box {
+    background-color: #BFD7B5;
+    padding: 2rem;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+    width: 100%;
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.product-image {
+    max-width: 100%;
+    height: 220px;
+    object-fit: contain;
+    border-radius: 12px;
+    margin-bottom: 1rem;
+    background-color: #fff;
+}
+
+.product-info p {
+    margin: 0.5rem 0;
+    font-size: 1rem;
+}
+
+/* Tabs Styling */
+.tabs-container {
+    margin-top: 2rem;
+    background-color: #BFD7B5;
+    border-radius: 1rem;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 800px;
+}
+
+.tabs-header {
+    display: flex;
+    border-bottom: 2px solid #A3C4BC;
+    text-align: center;
+}
+
+.tab-button {
+    padding: 1rem 1.5rem;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-family: 'Lora', serif;
+    font-size: 1rem;
+    color: #6A7243;
+    transition: all 0.3s ease;
+    flex: 1;
+    text-align: center;
+}
+
+.tab-button.active {
+    background-color: #80CABD;
+    color: white;
+    font-weight: bold;
+}
+
+.tab-button:hover:not(.active) {
+    background-color: #A3C4BC;
+    color: white;
+}
+
+.tab-content {
+    padding: 1.5rem;
+}
+
+/* Details Content */
+.details-content {
+    text-align: left;
+}
+
+.details-content p {
+    margin: 0.8rem 0;
+    line-height: 1.5;
+}
+
+.details-content strong {
+    color: #6A7243;
+    margin-right: 0.5rem;
+}
+
+/* Reviews Styling */
+.reviews-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;      /* centers children horizontally */
+    width: 100%;
+    max-width: 900px;
+    margin: 2rem auto;        /* vertical spacing + center block */
+    box-sizing: border-box;
+}
+
+.reviews-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    width: 100%;
+    max-width: 600px;
+}
+
+.review-card {
+    background-color: #FBF6E4;
+    padding: 1.2rem;
+    border-radius: 0.8rem;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    width: 100%;
+    text-align: center;
+}
+
+.review-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0.5rem;
+    text-align: center;
+}
+
+.review-user {
+    font-weight: bold;
+    color: #6A7243;
+}
+
+.review-date {
+    color: #888;
+    font-size: 0.9rem;
+}
+
+.review-rating {
+    display: flex;
+    gap: 0.2rem;
+    margin-bottom: 0.5rem;
+}
+
+.star {
+    color: #FFD700;
+}
+
+.review-comment {
+    line-height: 1.5;
+}
+
+/* Review Form */
+.review-form {
+    margin-top: 2rem;
+    background-color: #FBF6E4;
+    padding: 1.8rem;
+    border-radius: 1rem;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.review-form h3 {
+    margin-bottom: 1.2rem;
+    color: #6A7243;
+    font-size: 1.3rem;
+}
+
+.rating-selector {
+    display: flex;
+    gap: 0.8rem;
+    margin-bottom: 1.2rem;
+}
+
+.rating-selector button {
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: #ccc;
+    transition: color 0.2s ease;
+}
+
+.rating-selector button.selected {
+    color: #FFD700;
+}
+
+.review-form textarea {
+    width: 100%;
+    max-width: 600px;
+    padding: 1rem;
+    border: 1px solid #A3C4BC;
+    border-radius: 0.5rem;
+    font-family: 'Lora', serif;
+    resize: vertical;
+    min-height: 120px;
+    margin-bottom: 1.2rem;
+}
+
+.submit-review-btn {
+    background-color: #80CABD;
+    color: white;
+    border: none;
+    padding: 0.8rem 1.5rem;
+    border-radius: 0.5rem;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+    align-self: center;
+}
+
+.submit-review-btn:hover {
+    background-color: #6FB5A6;
+}
+
+/* Alternatives Section */
+.alternatives-section {
+    margin-top: 2rem;
+    width: 100%;
+    max-width: 800px;
+}
+
+.alternatives-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin-top: 1rem;
+}
+
+.alternative-card {
+    background-color: #FBF6E4;
+    border-radius: 1rem;
+    overflow: hidden;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s ease;
+    cursor: pointer;
+}
+
+.alternative-card:hover {
+    transform: translateY(-5px);
+}
+
+.alternative-image {
+    width: 100%;
+    height: 150px;
+    object-fit: contain;
+    background-color: white;
+}
+
+.alternative-info {
+    padding: 1rem;
+}
+
+.alternative-info h4 {
+    margin: 0 0 0.5rem 0;
+    color: #6A7243;
+}
+
+.improvements {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 0.5rem;
+}
+
+.improvement-tag {
+    background-color: #80CABD;
+    color: white;
+    padding: 0.3rem 0.6rem;
+    border-radius: 1rem;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+.recommendation-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centers the title and grid */
+    margin-top: 3rem;
+    padding-top: 2rem;
+    border-top: 2px solid #A3C4BC;
+    width: 100%;
+}
+
+.recommendation-title {
+    font-size: 1.5rem;
+    color: #6A7243;
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+.recommendation-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 1.5rem;
+    justify-content: center;
+    max-width: 1000px;
+    width: 100%;
+}
+
+.recommendation-card {
+    background-color: #BFD7B5;
+    border-radius: 12px;
+    padding: 1rem;
+    text-align: center;
+    cursor: pointer;
+    transition: transform 0.2s ease-in-out;
+}
+
+.recommendation-card:hover {
+    transform: translateY(-5px);
+    background-color: #A3C4BC;
+}
+
+.rec-image {
+    width: 100%;
+    height: 160px;
+    object-fit: contain;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.loading-screen {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 70vh;
+    font-family: "Lora", serif;
+    color: #6A7243;
+    font-size: 1.2rem;
+    text-align: center;
+}
+
+.spinner {
+    width: 50px;
+    height: 50px;
+    border: 6px solid #A3C4BC;
+    border-top: 6px solid #80CABD;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin-bottom: 15px;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.no-product-gif {
+    max-width: 300px;
+    margin: 2rem 0;
+}
+
+.compare-btn {
+    background-color: #80CABD;
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 0.5rem;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 0.5rem;
+    transition: background-color 0.3s ease;
+}
+
+.compare-btn:hover {
+    background-color: #6FB5A6;
+}
+
+/* mobile-only table stacking + centering */
+@media (max-width: 600px) {
+    /* only affect the nutrition tables in details & compare pages */
+    .product-details-page .nutrition-table,
+    .compare-container .nutrition-table {
+        display: block;
+        margin: 0 auto;          /* center the whole table */
+        max-width: 90%;          /* don’t let it be too wide */
+    }
+
+    /* each row becomes its own block, centered, with a max-width */
+    .product-details-page .nutrition-table tr,
+    .compare-container .nutrition-table tr {
+        display: block;
+        max-width: 320px;        /* tweak as you like */
+        margin: 0 auto 1rem;     /* center each “card” + spacing */
+        border-bottom: 1px solid #A3C4BC;
+    }
+
+    /* stack cells and center their contents */
+    .product-details-page .nutrition-table td,
+    .compare-container .nutrition-table td {
+        display: flex;
+        justify-content: center;
+        padding: 0.5rem 0;
+        text-align: center;
+    }
+
+    /* inject the header label before each cell value */
+    .product-details-page .nutrition-table td::before,
+    .compare-container .nutrition-table td::before {
+        content: attr(data-label);
+        font-weight: bold;
+        margin-right: 0.5rem;
+    }
+}
+
+/* restore desktop/tablet layout above 600px */
+@media (min-width: 601px) {
+    .product-details-page .nutrition-table,
+    .compare-container .nutrition-table {
+        display: table;
+        margin: 2rem auto;       /* or whatever your desktop margin is */
+        max-width: 800px;        /* or your original max-width */
+    }
+    .product-details-page .nutrition-table tr,
+    .compare-container .nutrition-table tr {
+        display: table-row;
+        margin: 0;
+        max-width: none;
+        border-bottom: 1px solid #A3C4BC;
+    }
+    .product-details-page .nutrition-table td,
+    .compare-container .nutrition-table td {
+        display: table-cell;
+        text-align: center;        /* your original alignment */
+        padding: 12px 15px;      /* your original padding */
+    }
+    .product-details-page .nutrition-table td::before,
+    .compare-container .nutrition-table td::before {
+        content: none;
+    }
+}

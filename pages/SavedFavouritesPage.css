@@ -1,0 +1,143 @@
+.favorites-page {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background-color: #FBF6E4;
+    color: #6A7243;
+    font-family: "Lora", serif;
+    text-align: center; /* Should center text in this container */
+}
+
+.favorites-page h2 {
+    width: 100%;
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+    text-align: center; /* Extra rule to be explicit */
+}
+
+
+.favorites-grid {
+    display: grid;
+    /* slightly smaller columns than before */
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 2.5rem;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto 3rem;
+    justify-items: center;
+    padding: 2rem;
+}
+
+.favorite-card {
+    background-color: #BFD7B5;
+    border-radius: 16px;
+    padding: 1.2rem; /* smaller internal padding */
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease-in-out;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 100%;
+    max-width: 200px; /* narrower card */
+    cursor: pointer;
+    margin-bottom: 2rem; /* extra spacing at bottom */
+}
+
+.favorite-card:hover {
+    transform: translateY(-5px);
+}
+
+.favorite-image {
+    max-width: 100%;
+    height: 160px;
+    object-fit: contain;
+    border-radius: 12px;
+    margin-bottom: 12px;
+    background-color: #fff;
+}
+
+.favorite-card h3 {
+    font-size: 1.1rem;
+    margin: 0.5rem 0 0.3rem;
+}
+
+.favorite-card p {
+    font-size: 0.95rem;
+    margin: 0.2rem 0;
+}
+
+.favorite-card button {
+    margin-top: 10px;
+    padding: 0.5rem 1rem;
+    background-color: #80CABD;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.favorite-card button:hover {
+    background-color: #6AB8AA;
+}
+
+.empty-favourites {
+    text-align: center;
+    padding: 2rem;
+    background-color: #BFD7B5;
+    border-radius: 16px;
+    max-width: 500px;
+    width: 100%;
+    margin: 2rem 0;
+}
+
+.empty-favourites p {
+    margin-bottom: 1rem;
+}
+
+.back-button:hover {
+    background-color: #6FB0A6;
+    transform: scale(1.05);
+}
+
+.loading-screen {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 70vh;
+    font-family: "Lora", serif;
+    color: #6A7243;
+    font-size: 1.2rem;
+    text-align: center;
+}
+.back-button{
+    background-color: #80CABD;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 0.4rem 0.8rem;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+    margin-top: 1rem;
+}
+
+.spinner {
+    width: 50px;
+    height: 50px;
+    border: 6px solid #A3C4BC;
+    border-top: 6px solid #80CABD;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin-bottom: 15px;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}

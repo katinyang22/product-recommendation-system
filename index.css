@@ -1,0 +1,53 @@
+body {
+  font-family: "Lora", serif;
+  background: #FBF6E4;
+  color: #6A7243;
+  margin: 0;
+  padding: 0;
+}
+
+@font-face {
+  font-family: 'Lora';
+  src: url('../public/fonts/Lora.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Lora';
+  src: url('../public/fonts/Lora-Italic.ttf') format('truetype');
+  font-weight: normal;
+  font-style: italic;
+}
+
+/* Apply Lora globally */
+body {
+  font-family: 'Lora', serif;
+}
+.scanner-container {
+  text-align: center;
+  padding: 20px;
+}
+
+.scanned-result {
+  font-size: 18px;
+  color: #6A7243;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.scan-button, .manual-button {
+  background-color: #80CABD;
+  color: white;
+  font-size: 18px;
+  padding: 10px 20px;
+  margin: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.scan-button:hover, .manual-button:hover {
+  background-color: #6FB0A6;
+}

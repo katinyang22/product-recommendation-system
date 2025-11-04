@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/static/css/main.7ef291dd.css",
+    "main.js": "/static/js/main.25946154.js",
+    "static/media/Lora-Italic.ttf": "/static/media/Lora-Italic.81d1cb5fbde40e226ac0.ttf",
+    "static/media/Lora.ttf": "/static/media/Lora.0cb326edde69dd6cb192.ttf",
+    "index.html": "/index.html",
+    "main.7ef291dd.css.map": "/static/css/main.7ef291dd.css.map",
+    "main.25946154.js.map": "/static/js/main.25946154.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.7ef291dd.css",
+    "static/js/main.25946154.js"
+  ]
+}

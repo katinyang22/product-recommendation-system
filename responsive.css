@@ -1,0 +1,146 @@
+/* Responsive overrides for mobile-first layout, preserving existing theme */
+
+@media (max-width: 768px) {
+    /* Global container padding */
+    .main-container,
+    .product-details-page,
+    .compare-container,
+    .favorites-page,
+    .dashboard-container,
+    .start-container,
+    .signin-container,
+    .enter-manually-page,
+    .help-container {
+        padding: 1rem;
+    }
+
+    /* Header/nav adjustments */
+    .header {
+        flex-direction: column;
+        align-items: center;
+        gap: 0.5rem;
+    }
+    .nav-buttons {
+        justify-content: center;
+    }
+
+    /* Search & Filter full-width */
+    .search-bar input,
+    .filter-section input,
+    .filter-section select {
+        width: 100%;
+        max-width: none;
+    }
+
+    /* Grid layouts collapse to one column */
+    .product-grid,
+    .main-product-card,
+    .favorites-grid,
+    .recommendation-grid,
+    .ingredient-grid {
+        grid-template-columns: 1fr !important;
+    }
+    .compare-grid {
+        grid-template-columns: 1fr !important;
+    }
+
+    /* Cards full-width */
+    .main-product-card,
+    .favorite-card,
+    .alternative-card {
+        max-width: 100%;
+    }
+
+    /* Tables become stacked */
+    .nutrition-table,
+    .nutrient-table {
+        display: block;
+        width: 100%;
+    }
+    .nutrition-table thead,
+    .nutrient-table thead {
+        display: none;
+    }
+    .nutrition-table tr,
+    .nutrient-table tr {
+        display: block;
+        margin-bottom: 1rem;
+        border-bottom: 1px solid #A3C4BC;
+    }
+    .nutrition-table td,
+    .nutrient-table td {
+        display: flex;
+        justify-content: space-between;
+        padding: 0.5rem 0;
+    }
+    .nutrition-table td::before,
+    .nutrient-table td::before {
+        content: attr(data-label);
+        font-weight: bold;
+    }
+
+    /* Tabs to accordion collapse */
+    .tabs-header {
+        display: none;
+    }
+    .tab-content > * {
+        margin-bottom: 1rem;
+        border: 1px solid #A3C4BC;
+        border-radius: 8px;
+        padding: 0.75rem;
+        background: #FFF8E7;
+    }
+
+    /* Bottom nav if used */
+    .bottom-nav {
+        display: flex;
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        background: #FBF6E4;
+        border-top: 1px solid #A3C4BC;
+        justify-content: space-around;
+        padding: 0.5rem 0;
+        z-index: 100;
+    }
+    .AppContent {
+        padding-bottom: 4rem;
+    }
+}
+
+.product-details-page .reviews-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;      /* horizontally center everything */
+    padding: 0;               /* remove extra padding if any */
+}
+
+.product-details-page .reviews-section {
+    background: transparent;  /* remove the pale page-background behind reviews */
+    width: 100%;              /* full-width container */
+    max-width: none;          /* don’t constrain it on mobile */
+    padding: 0;               /* remove any internal padding */
+    margin: 1rem 0;           /* vertical spacing only */
+}
+
+.product-details-page .review-card {
+    background: white;        /* or transparent if you want no box BG */
+    width: 100%;
+    max-width: 320px;         /* card becomes narrow and centered */
+    margin: 0 auto 1rem;      /* center each card + spacing below */
+    padding: 1rem;            /* comfortable tap area */
+}
+
+/* Stretch the form elements too */
+.product-details-page .review-form {
+    width: 100%;
+    max-width: 320px;
+    margin: 0 auto;
+    padding: 1rem;
+}
+.product-details-page .review-form select,
+.product-details-page .review-form textarea,
+.product-details-page .submit-review-btn {
+    width: 100%;
+}

@@ -1,0 +1,71 @@
+.signin-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #fbf6e4;
+}
+
+.signin-container {
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    width: 360px;
+    text-align: center;
+}
+
+.signin-container h2 {
+    margin-bottom: 20px;
+    color: #6a7243;
+}
+
+.signin-container input {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin: 12px 0;
+    border: 1px solid #ccc;
+    border-radius: 12px;
+    font-size: 16px;
+}
+
+.signin-button {
+    width: 100%;
+    padding: 12px;
+    background-color: #80cabd;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background-color 0.3s ease;
+}
+
+.signin-button:hover {
+    background-color: #6cb5a6;
+}
+
+.toggle-link {
+    margin-top: 15px;
+    color: #6a7243;
+    cursor: pointer;
+    font-size: 14px;
+    text-decoration: underline;
+}
+.back-button {
+    background: none;
+    border: none;
+    color: #6a7243; /* match your theme */
+    font-size: 1rem;
+    cursor: pointer;
+    padding: 0;
+    margin: 0;
+    outline: none;
+}
+
+.back-button:hover {
+    text-decoration: none;
+    transform: translateX(-2px); /* subtle hover motion */
+}

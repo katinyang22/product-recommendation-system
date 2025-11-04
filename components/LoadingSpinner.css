@@ -1,0 +1,68 @@
+.spinner-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(251, 246, 228, 0.8); /* light overlay */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    flex-direction: column;
+}
+
+.spinner {
+    border: 6px solid #A3C4BC;
+    border-top: 6px solid #80CABD; /* Tiffany Blue */
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    animation: spin 1s linear infinite;
+    margin-bottom: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.spinner-text {
+    color: #6A7243;
+    font-family: 'Lora', serif;
+    font-size: 1.2rem;
+    margin-top: 10px;
+    text-align: center;
+    max-width: 300px;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Inline spinner variant */
+.spinner-inline {
+    display: inline-block;
+    width: 30px;
+    height: 30px;
+    border: 4px solid #A3C4BC;
+    border-top: 4px solid #80CABD;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin-right: 10px;
+    vertical-align: middle;
+}
+
+/* Small spinner variant */
+.spinner-small {
+    width: 40px;
+    height: 40px;
+    border: 5px solid #A3C4BC;
+    border-top: 5px solid #80CABD;
+}
+
+/* Large spinner variant */
+.spinner-large {
+    width: 80px;
+    height: 80px;
+    border: 8px solid #A3C4BC;
+    border-top: 8px solid #80CABD;
+}

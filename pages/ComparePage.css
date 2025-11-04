@@ -1,0 +1,390 @@
+.compare-container {
+    padding: 2rem;
+    text-align: center;
+    font-family: 'Lora', serif;
+    background-color: #FBF6E4;
+    color: #6A7243;
+}
+
+.compare-title {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+}
+
+.compare-grid {
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.compare-card {
+    background-color: #BFD7B5;
+    padding: 1.5rem;
+    border-radius: 16px;
+    max-width: 350px;
+    width: 100%;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.compare-image {
+    max-width: 100%;
+    height: 200px;
+    object-fit: contain;
+    border-radius: 12px;
+    margin-bottom: 1rem;
+}
+
+/* Nutrition Table Styling */
+.nutrition-table {
+    width: 100%;
+    max-width: 800px;
+    margin: 2rem auto;
+    border-collapse: collapse;
+    background-color: #BFD7B5;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.nutrition-table th, 
+.nutrition-table td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #A3C4BC;
+}
+
+.nutrition-table th {
+    background-color: #80CABD;
+    color: white;
+    font-weight: bold;
+}
+
+.nutrition-table tr:last-child td {
+    border-bottom: none;
+}
+
+.nutrition-table tr:hover {
+    background-color: #A3C4BC;
+}
+
+/* Nutrition Charts Styling */
+.nutrition-charts {
+    margin: 2rem auto;
+    max-width: 800px;
+    background-color: #BFD7B5;
+    padding: 1.5rem;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.nutrition-charts h3 {
+    margin-bottom: 1.5rem;
+    color: #6A7243;
+}
+
+.chart-container {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.chart-row {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.chart-label {
+    width: 100px;
+    text-align: right;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 0.5rem;
+}
+
+.nutrient-icon {
+    font-size: 1.2rem;
+}
+
+.chart-bars {
+    flex: 1;
+    display: flex;
+    gap: 1rem;
+    height: 30px;
+}
+
+.chart-bar-container {
+    flex: 1;
+    position: relative;
+    height: 100%;
+}
+
+.chart-bar {
+    height: 100%;
+    border-radius: 10px;
+    transition: width 0.5s ease;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding-right: 10px;
+    min-width: 40px;
+}
+
+.bar-value {
+    color: white;
+    font-weight: bold;
+    font-size: 0.8rem;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+.product-a {
+    background-color: #80CABD;
+}
+
+.product-b {
+    background-color: #A3C4BC;
+}
+
+.chart-bar.better {
+    background-color: #4CAF50;
+}
+
+.chart-bar.worse {
+    background-color: #F44336;
+}
+
+.chart-difference {
+    width: 80px;
+    text-align: left;
+    font-weight: bold;
+}
+
+.difference {
+    padding: 2px 8px;
+    border-radius: 12px;
+    font-size: 0.8rem;
+}
+
+.difference.positive {
+    background-color: #4CAF50;
+    color: white;
+}
+
+.difference.negative {
+    background-color: #F44336;
+    color: white;
+}
+
+.chart-legend {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin-top: 1.5rem;
+    padding-top: 1rem;
+    border-top: 1px solid #A3C4BC;
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.legend-color {
+    width: 20px;
+    height: 20px;
+    border-radius: 4px;
+}
+
+.legend-color.better {
+    background-color: #4CAF50;
+}
+
+.legend-color.worse {
+    background-color: #F44336;
+}
+
+.legend-color.neutral {
+    background-color: #80CABD;
+}
+
+/* Ingredient Comparison Styling */
+.ingredient-comparison {
+    margin: 2rem auto;
+    max-width: 800px;
+    background-color: #BFD7B5;
+    padding: 1.5rem;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.ingredient-comparison h3 {
+    margin-bottom: 1.5rem;
+    color: #6A7243;
+}
+
+.ingredient-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    margin-bottom: 1.5rem;
+}
+
+.ingredient-column h4 {
+    margin-bottom: 1rem;
+    color: #6A7243;
+}
+
+.ingredient-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.ingredient-item {
+    padding: 0.5rem;
+    border-radius: 8px;
+    background-color: #FBF6E4;
+    transition: transform 0.2s ease;
+}
+
+.ingredient-item.common {
+    background-color: #80CABD;
+    color: white;
+}
+
+.ingredient-item.unique {
+    background-color: #A3C4BC;
+}
+
+.ingredient-item:hover {
+    transform: translateX(5px);
+}
+
+.ingredient-summary {
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid #A3C4BC;
+}
+
+.ingredient-summary p {
+    margin: 0.5rem 0;
+}
+
+.back-button {
+    margin-top: 2rem;
+    padding: 0.5rem 1.5rem;
+    background-color: #80CABD;
+    border: none;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 10px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.back-button:hover {
+    background-color: #6AB8AA;
+    transform: scale(1.05);
+}
+
+.nutrition-table td::before {
+    content: attr(data-label);
+    font-weight: bold;
+}
+/* mobile-only table stacking + centering */
+@media (max-width: 600px) {
+    /* only affect the nutrition tables in details & compare pages */
+    .product-details-page .nutrition-table,
+    .compare-container .nutrition-table {
+        display: block;
+        margin: 0 auto;          /* center the whole table */
+        max-width: 90%;          /* don’t let it be too wide */
+    }
+
+    /* each row becomes its own block, centered, with a max-width */
+    .product-details-page .nutrition-table tr,
+    .compare-container .nutrition-table tr {
+        display: block;
+        max-width: 320px;        /* tweak as you like */
+        margin: 0 auto 1rem;     /* center each “card” + spacing */
+        border-bottom: 1px solid #A3C4BC;
+    }
+
+    /* stack cells and center their contents */
+    .product-details-page .nutrition-table td,
+    .compare-container .nutrition-table td {
+        display: flex;
+        justify-content: center;
+        padding: 0.5rem 0;
+        text-align: center;
+    }
+
+    /* inject the header label before each cell value */
+    .product-details-page .nutrition-table td::before,
+    .compare-container .nutrition-table td::before {
+        content: attr(data-label);
+        font-weight: bold;
+        margin-right: 0.5rem;
+    }
+}
+
+/* restore desktop/tablet layout above 600px */
+@media (min-width: 601px) {
+    .product-details-page .nutrition-table,
+    .compare-container .nutrition-table {
+        display: table;
+        margin: 2rem auto;       /* or whatever your desktop margin is */
+        max-width: 800px;        /* or your original max-width */
+    }
+    .product-details-page .nutrition-table tr,
+    .compare-container .nutrition-table tr {
+        display: table-row;
+        margin: 0;
+        max-width: none;
+        border-bottom: 1px solid #A3C4BC;
+    }
+    .product-details-page .nutrition-table td,
+    .compare-container .nutrition-table td {
+        display: table-cell;
+        text-align: center;        /* your original alignment */
+        padding: 12px 15px;      /* your original padding */
+    }
+    .product-details-page .nutrition-table td::before,
+    .compare-container .nutrition-table td::before {
+        content: none;
+    }
+}
+
+
+/* Loading Screen */
+.loading-screen {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 70vh;
+    font-family: "Lora", serif;
+    color: #6A7243;
+    font-size: 1.2rem;
+    text-align: center;
+}
+
+.spinner {
+    width: 50px;
+    height: 50px;
+    border: 6px solid #A3C4BC;
+    border-top: 6px solid #80CABD;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin-bottom: 15px;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}

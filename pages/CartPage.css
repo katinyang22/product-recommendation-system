@@ -1,0 +1,98 @@
+.cart-container {
+    padding: 2rem;
+    font-family: 'Lora', serif;
+    background-color: #FBF6E4;
+    min-height: 100vh;
+    color: #6A7243;
+    text-align: center;
+}
+
+.cart-title {
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+}
+
+.empty-message {
+    font-style: italic;
+    font-size: 1.2rem;
+    color: #999;
+}
+
+.cart-items {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 1.5rem;
+    justify-content: center;
+    margin-bottom: 2rem;
+}
+
+.cart-card {
+    background-color: #BFD7B5;
+    border-radius: 16px;
+    padding: 1rem;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: left;
+}
+
+.cart-image {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+    border-radius: 12px;
+    background-color: white;
+    margin-bottom: 1rem;
+}
+
+.cart-info h3 {
+    font-size: 1.2rem;
+    margin: 0.5rem 0;
+}
+
+.cart-info p {
+    margin: 0.25rem 0;
+}
+
+.remove-button {
+    margin-top: 10px;
+    background-color: #e06e6e;
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.remove-button:hover {
+    background-color: #c44f4f;
+}
+
+.total-container {
+    margin-top: 2rem;
+}
+
+.back-button {
+    margin-top: 1rem;
+    background-color: #80CABD;
+    color: white;
+    padding: 0.75rem 1.5rem;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.checkout-button {
+    background-color: #80CABD;
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    font-size: 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: background-color 0.3s ease;
+}
+
+.checkout-button:hover {
+    background-color: #6AB8AA;
+}

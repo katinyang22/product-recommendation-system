@@ -1,0 +1,126 @@
+.scanner-container {
+    background-color: #FBF6E4;
+    min-height: 100vh;
+    color: #6A7243;
+    padding: 2rem 1rem;
+    text-align: center;
+    font-family: 'Lora', serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.scanner-container h2 {
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+}
+
+.back-button {
+    background-color: #80CABD;
+    color: white;
+    font-size: 16px;
+    padding: 12px 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease;
+    min-width: 180px;
+    margin-bottom: 1.5rem;
+}
+
+.back-button:hover {
+    background-color: #6AB8AA;
+    transform: scale(1.05);
+}
+
+.video-wrapper {
+    display: flex;
+    justify-content: center;
+    margin-top: 1rem;
+    position: relative;
+    width: 100%;
+    max-width: 500px;
+}
+
+.video-preview {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    border: 3px solid #80CABD;
+}
+
+.scanner-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    pointer-events: none;
+}
+
+.scanner-line {
+    width: 80%;
+    height: 2px;
+    background-color: #80CABD;
+    animation: scan 2s linear infinite;
+}
+
+@keyframes scan {
+    0% {
+        transform: translateY(-50px);
+    }
+    50% {
+        transform: translateY(50px);
+    }
+    100% {
+        transform: translateY(-50px);
+    }
+}
+
+.error {
+    color: #e74c3c;
+    background-color: #fadbd8;
+    padding: 1rem;
+    border-radius: 8px;
+    margin: 1rem 0;
+    max-width: 500px;
+    width: 100%;
+    font-weight: bold;
+}
+
+.scanner-instructions {
+    margin-top: 2rem;
+    background-color: #BFD7B5;
+    padding: 1.5rem;
+    border-radius: 12px;
+    max-width: 500px;
+    width: 100%;
+    text-align: left;
+}
+
+.scanner-instructions h3 {
+    margin-bottom: 1rem;
+    color: #6A7243;
+}
+
+.scanner-instructions ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.scanner-instructions li {
+    margin-bottom: 0.5rem;
+    display: flex;
+    align-items: center;
+}
+
+.scanner-instructions li:before {
+    content: "✓";
+    margin-right: 0.5rem;
+    color: #80CABD;
+    font-weight: bold;
+}
