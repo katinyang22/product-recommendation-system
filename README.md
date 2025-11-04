@@ -2,6 +2,8 @@
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
+Disclaimer: You may need to run the creation of React in order for this website to be running and functioning. If there are any issues let me know in the comments. 
+
 ## Available Scripts
 
 In the project directory, you can run:
