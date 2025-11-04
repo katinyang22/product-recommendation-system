@@ -1,0 +1,52 @@
+[
+  {
+    "code": "3017620422003",
+    "product_name": "Nutella",
+    "brands": "Ferrero",
+    "ingredients_text": "Sugar, palm oil, hazelnuts, cocoa, skimmed milk powder, whey powder, emulsifier: lecithins (soya), vanillin",
+    "image_url": "https://static.openfoodfacts.org/images/products/301/762/042/2003/front_en.400.jpg",
+    "nutrition_grades_tags": [
+      "e"
+    ]
+  },
+  {
+    "code": "3274080005003",
+    "product_name": "Petit Beurre",
+    "brands": "LU",
+    "ingredients_text": "Wheat flour, sugar, butter, skimmed milk, salt, raising agent",
+    "image_url": "https://static.openfoodfacts.org/images/products/327/408/000/5003/front_en.400.jpg",
+    "nutrition_grades_tags": [
+      "c"
+    ]
+  },
+  {
+    "code": "3057640385148",
+    "product_name": "Orangina",
+    "brands": "Orangina Schweppes",
+    "ingredients_text": "Carbonated water, orange juice, sugar, natural flavors, citrus pulp, stabilizers",
+    "image_url": "https://static.openfoodfacts.org/images/products/305/764/038/5148/front_en.400.jpg",
+    "nutrition_grades_tags": [
+      "d"
+    ]
+  },
+  {
+    "code": "7613035307718",
+    "product_name": "KitKat",
+    "brands": "Nestl\u00e9",
+    "ingredients_text": "Milk chocolate (sugar, cocoa butter, milk ingredients, cocoa mass, lactose, whey powder, soy lecithin), wheat flour, sugar, palm oil",
+    "image_url": "https://static.openfoodfacts.org/images/products/761/303/530/7718/front_en.400.jpg",
+    "nutrition_grades_tags": [
+      "e"
+    ]
+  },
+  {
+    "code": "3228881010018",
+    "product_name": "Bonne Maman Strawberry Jam",
+    "brands": "Bonne Maman",
+    "ingredients_text": "Strawberries, sugar, cane sugar, fruit pectin, lemon juice concentrate",
+    "image_url": "https://static.openfoodfacts.org/images/products/322/888/101/0018/front_en.400.jpg",
+    "nutrition_grades_tags": [
+      "c"
+    ]
+  }
+]
